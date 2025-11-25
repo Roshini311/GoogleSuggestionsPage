@@ -1,0 +1,22 @@
+.suggestion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0px;
+}
+
+.suggestion-text {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #475569;
+}
+
+.arrow-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.arrow-icon {
+  width: 20px;
+}
